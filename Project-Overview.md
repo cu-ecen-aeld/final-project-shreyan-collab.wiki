@@ -1,0 +1,65 @@
+# Vehicle Monitoring System
+
+# Overview
+## Project Definition
+This project aims to monitor the status of the vehicle in real time and continuously transmit data from the server to the client. The transmitted data includes the vehicles attitude measured using the MPU 6050 sensor (i2c) and the room temperature, humidity, and tire pressure measured using the BME280 sensor(i2c). Sensor data from the server will be sent to the client and the data will be displayed on the terminal and LEDs will be used to indicate the vehicle status.
+
+## Project Goals
+1. Build a Embedded Linux Image using Yocto.
+2. Implement client-server communication to transfer sensor data using Socket Programming.
+3. Implement I2C driver.
+4. Interface BME280 sensor with Raspberry Pi using I2C.
+5. Interface MPU6050 sensor with Raspberry Pi using I2c.
+
+## Project Motivation
+For all our assignments we have used QEMU. Thus, for our final project, we want to implement client-server communication between two hardware platforms and these hardware platforms must have a custom Linux distribution Image made by Yocto. Additionally, we also want to implement I2C driver and GPIO driver in the Yocto Build system.
+
+## Block Diagram
+![aesd-final-project](https://user-images.githubusercontent.com/63961263/160325088-579e5aa0-3e32-4922-86a8-f279ebac2ac2.jpg)
+
+# Target Build System
+We plan to use Yocto for both Client and Server Raspberry Pis.
+
+# Hardware Platform
+2 x Raspberry Pi 0 shall be used for client side and server side.
+
+# Open Source Projects Used
+1. [BME280 driver](https://github.com/fm4dd/pi-bme280)
+2. [libgpiod for LEDs](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
+
+# Previously Discussed Content
+1. Aesdsocket application for server communication
+2. Configuring and deploying Yocto
+
+# New Content
+1. Socket Communication between server RPi and client RPi
+2. Yocto implementation for RPi
+3. I2C interface.
+4. GPIO interface.
+
+# Shared Material
+No Shared material as of now.
+
+# Source Code Organization
+
+Yocto Repository will be hosted at [Yocto Repo](https://github.com/cu-ecen-aeld/final-project-bala9248)
+
+Application code will be hosted in a repository at [Application Code Repo](https://github.com/cu-ecen-aeld/final-project-shreyan-collab)
+
+# Group Overview
+
+## Team project members:
+Balapranesh Elango (Embedded SW Developer):
+1. Server side board bring-up with Yocto.
+2. MPU6050 sensor interface using I2C.
+3. IPC for sending data to server program.
+
+
+Shreyan Prabhu (Embedded SW Developer):
+1. Client side board bring-up with Yocto.
+2. BME280 sensor interface using I2C.
+3. Data processing and Client Application.
+
+
+# Schedule Page
+[Project Schedule Link](https://github.com/cu-ecen-aeld/final-project-shreyan-collab/wiki/Project-Schedule)
