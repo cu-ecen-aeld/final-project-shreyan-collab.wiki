@@ -22,7 +22,7 @@ For all our assignments we have used QEMU. Thus, for our final project, we want 
 We plan to use Yocto for both Client and Server Raspberry Pis.
 
 # Hardware Platform
-2 x Raspberry Pi 0 shall be used for client side and server side.
+2 x Raspberry Pi Zero shall be used for client side and server side.
 
 # Open Source Projects Used
 1. [BME280 driver](https://github.com/fm4dd/pi-bme280)
