@@ -2,14 +2,15 @@
 
 # Overview
 ## Project Definition
-This project aims to monitor the status of the vehicle in real time and continuously transmit data from the server to the client. The transmitted data includes the vehicles attitude measured using the MPU 6050 sensor (i2c) and the room temperature, humidity, and tire pressure measured using the BME280 sensor(i2c). Sensor data from the server will be sent to the client and the data will be displayed on the terminal and LEDs will be used to indicate the vehicle status.
+This project aims to monitor the status of the vehicle in real time and continuously transmit data from the server to the client. The transmitted data includes the vehicles attitude measured using the MPU 6050 sensor (i2c) and the temperature and tire pressure measured using the BME280 sensor(i2c). Sensor data from the server will be sent to the client and the data will be displayed on the terminal and LEDs will be used to indicate the vehicle status.
 
 ## Project Goals
 1. Build a Embedded Linux Image using Yocto.
 2. Implement client-server communication to transfer sensor data using Socket Programming.
 3. Implement I2C driver.
 4. Interface BME280 sensor with Raspberry Pi using I2C.
-5. Interface MPU6050 sensor with Raspberry Pi using I2c.
+5. Interface MPU6050 sensor with Raspberry Pi using I2C.
+6. Implement GPIO driver
 
 ## Project Motivation
 For all our assignments we have used QEMU. Thus, for our final project, we want to implement client-server communication between two hardware platforms and these hardware platforms must have a custom Linux distribution Image made by Yocto. Additionally, we also want to implement I2C driver and GPIO driver in the Yocto Build system.
