@@ -28,6 +28,7 @@ We plan to use Yocto for both Client and Server Raspberry Pis.
 # Open Source Projects Used
 1. [BME280 driver](https://github.com/fm4dd/pi-bme280)
 2. [libgpiod for LEDs](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
+3. [MPU6050 Raspberry Pi Interface](https://www.electronicwings.com/raspberry-pi/mpu6050-accelerometergyroscope-interfacing-with-raspberry-pi#:~:text=MPU6050%20sensor%20module%20is%20an,using%20its%20Auxiliary%20I2C%20bus.)
 
 # Previously Discussed Content
 1. Aesdsocket application for server communication
