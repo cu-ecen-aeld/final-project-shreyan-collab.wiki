@@ -14,5 +14,5 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  | Bala            | [Yocto Environment setup for Server](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/1)|
+| Sprint 1     | :+:  | Bala            | [Yocto Environment setup for Server](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/1)|
 | Sprint 1     |   :x:    | Shreyan             | [Yocto Environment setup for Client](https://github.com/cu-ecen-aeld/final-project-shreyan-collab/issues/1) |
