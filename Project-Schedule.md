@@ -14,5 +14,7 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:   | Bala            | [Yocto Environment setup for Server](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/1)|
-| Sprint 1     |  :heavy_plus_sign:  | Shreyan             | [Yocto Environment setup for Client](https://github.com/cu-ecen-aeld/final-project-shreyan-collab/issues/1) |
+| Sprint 1     | :heavy_check_mark:| Bala            | [Yocto Environment setup for Server](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/1)|
+| Sprint 1     |   :heavy_check_mark:    | Shreyan             | [Yocto Environment setup for Client](https://github.com/cu-ecen-aeld/final-project-shreyan-collab/issues/1)|
+| Sprint 2     | :x:| Bala            | [MPU6050 Sensor Integration](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/3)|
+| Sprint 2     |  :x:     | Shreyan             | add link|
