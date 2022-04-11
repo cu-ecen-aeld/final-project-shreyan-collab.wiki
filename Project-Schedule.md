@@ -19,4 +19,4 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:| Bala            | [MPU6050 Sensor Integration](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/3)|
 | Sprint 2     |  :heavy_check_mark:   | Shreyan             | [Interfacing BMP280 sensor](https://github.com/cu-ecen-aeld/final-project-shreyan-collab/issues/3)|
 | Sprint 3     | :heavy_plus_sign:| Bala            | [Server Integration](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/4)|
-| Sprint 3     |  :heavy_plus_sign:   | Shreyan             | Add link|
+| Sprint 3     |  :heavy_plus_sign:   | Shreyan             | [Full Socket Communication](https://github.com/cu-ecen-aeld/final-project-shreyan-collab/issues/4)|
