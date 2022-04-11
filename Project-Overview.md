@@ -2,16 +2,16 @@
 
 # Overview
 ## Project Definition
-This project aims to monitor the status of the vehicle in real time and continuously transmit data from the server to the client. The transmitted data includes the vehicles attitude measured using the MPU 6050 sensor (i2c) and the temperature and tire pressure measured using the BME280 sensor(i2c). Sensor data from the server will be sent to the client and the data will be displayed on the terminal and LEDs will be used to indicate the vehicle status.
+This project aims to monitor the status of the vehicle in real time and continuously transmit data from the server to the client. The transmitted data includes the vehicles attitude measured using the MPU 6050 sensor (I2C) and the temperature and tire pressure measured using the BME280 sensor(I2C / SPI). Sensor data from the server will be sent to the client and the data will be displayed on the terminal and LEDs will be used to indicate the vehicle status.
 
 ## Project Goals
 1. Build a Embedded Linux Image using Yocto.
 2. Implement client-server communication to transfer sensor data using Socket Programming.
-3. Implement the I2C driver.
+3. Implement I2C driver.
 4. Interface BME280 sensor with Raspberry Pi using I2C.
 5. Interface MPU6050 sensor with Raspberry Pi using I2C.
-6. Implement GPIO driver
-7. Interfacing GPS for real time location / Camera for drowsiness detection / LCD for displaying real-time data in addition to LED's (STRETCHED GOAL)
+6. Implement GPIO driver.
+7. Interfacing GPS for real time location / Camera for drowsiness detection / LCD for displaying real-time data in addition to LEDs (Stretched Goals)
 
 ## Project Motivation
 For all our assignments we have used QEMU. Thus, for our final project, we want to implement client-server communication between two hardware platforms and these hardware platforms must have a custom Linux distribution Image made by Yocto. Additionally, we also want to implement I2C driver and GPIO driver in the Yocto Build system.
@@ -28,7 +28,7 @@ We plan to use Yocto for both Client and Server Raspberry Pis.
 # Open Source Projects Used
 1. [BME280 driver](https://github.com/fm4dd/pi-bme280)
 2. [libgpiod for LEDs](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
-3. [MPU6050 Raspberry Pi Interface](https://www.electronicwings.com/raspberry-pi/mpu6050-accelerometergyroscope-interfacing-with-raspberry-pi#:~:text=MPU6050%20sensor%20module%20is%20an,using%20its%20Auxiliary%20I2C%20bus.)
+3. [MPU 6050 Driver](https://www.electronicwings.com/raspberry-pi/mpu6050-accelerometergyroscope-interfacing-with-raspberry-pi#:~:text=MPU6050%20sensor%20module%20is%20an,using%20its%20Auxiliary%20I2C%20bus.)
 
 # Previously Discussed Content
 1. Aesdsocket application for server communication
@@ -45,9 +45,11 @@ No Shared material as of now.
 
 # Source Code Organization
 
-Yocto Repository will be hosted at [Yocto Repo](https://github.com/cu-ecen-aeld/final-project-bala9248)
+Yocto Repository for server will be hosted at [Yocto Server Repo](https://github.com/cu-ecen-aeld/final-project-bala9248)
 
-Application code will be hosted in a repository at [Application Code Repo](https://github.com/cu-ecen-aeld/final-project-shreyan-collab)
+Yocto Repository for client will be hosted at [Yocto Client Repo](https://github.com/cu-ecen-aeld/final-project-shreyan-collab)
+
+Application code and Socket Communication code will be hosted at [Application Code Repo](https://github.com/cu-ecen-aeld/Finalproject-Shreyan-Bala-shared)
 
 # Group Overview
 
@@ -65,4 +67,4 @@ Shreyan Prabhu (Embedded SW Developer):
 
 
 # Schedule Page
-[Project Schedule Link](https://github.com/cu-ecen-aeld/final-project-shreyan-collab/wiki/Project-Schedule)
+[Project Schedule Link](https://github.com/cu-ecen-aeld/final-project-bala9248/wiki/Project-Schedule)
