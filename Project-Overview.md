@@ -71,7 +71,7 @@ Shreyan Prabhu (Embedded SW Developer):
 3. Data processing and Client Application.
 4. LED interface using Libgpiod
 5. Adding SPI support for yocto build
-6. Adding gdb and Valgrind support for yocto build for debugging purposes
+6. Adding Gdb and Valgrind support for yocto build for debugging purposes
 
 
 # Schedule Page
