@@ -11,30 +11,29 @@ High-level overview of the project
 Tasks accomplished by me in each sprint
 
 The project working demonstration:
- 1. Obtaining sensor data and sending the sensor data over a message queue to the server\
- 2. Server obtaining sensor data over a message queue and sending this sensor data to the client\
- 3. Client receiving and processing the sensor data and printing it out to the terminal and OLED display along with LED blinking showing active client-server communication
+ 1. The hardware setup of the final project and brief of the client and server setup
+ 2. The server end Rpi collecting sensor's data through a message queue and sending it to the client via socket communication
+ 3. Client establishes socket communication which is indicated through blinking led and receives data from the server end.
+ 4. The server process the raw strings to obtain sensor value and displays it in the OLED screen
 
 Challenges faced and lessons learned
 
 ## Challenges
-My most difficult challenge when implementing this project were:
+1. Initially I could not able to interface the BME280 sensor since I had limited debugging options in the yocto build. Later I debugged the problem by hooking up a logic analyzer and by interfacing the sensor with Arduino. This helped me to incrementally update the application code and helped to interface the sensor
 
-1. Not having a keyboard made me use the RPi as an headless embedded system. I had to workaround and create a script that run on boot time and brings up wifi so that I can SSH into the RPi.
+2. I faced a few issues while building the yocto custom image. But by reading the log/error messages which displays at the build, I could able to debug the issue. I faced a build Error, file format not recognized. I read the log message and solved the build error by deleting the executable generated in the Virtual machine which led build.sh to create a new executable for RPI 3b+ architecture
 
-2. Sensor integration was difficult without the debug tools in the target system that are usually used present in an IDE.
-
-3. The OLED was not working for a long time. I though that this was a software issue and was debugging the software only but I later found out that it was a hardware issue.
+3. While working on providing SPI support for the yocto build, I could not figure out how to test whether the changes were made in build.sh works as I didn't had an SPI sensor and the lead time was high in procuring one. So I connected MISO and MOSI pins and verified the functionality through test code without having a sesnor. 
 
 ## Lessons Learned
 The most important topics I learned from this project were:
 
-1. Building a custom embedded linux image using yocto.
+1. Modifying the build image to support yocto build for real hardware
 
-2. Adding I2C and GPIO support to this custom image using yocto.
+2. Using external hardware to debug the sensor application code in the absence of sophisticated debugging features of the IDE.
 
-3. Message queue implementation for IPC between two processes.
+3. Providing SPI, I2C and GPIO support for the yocto build
 
-4. Interfacing sensors without much debug tools available in the target environment. 
+4. Providing debugging support including gdb and valgrind for the yocto build.
 
-5. I learnt about scrum practices, issues tracking on github, and markdown language. 
+5. Learnt how to bring up a project through scrum practices, maintaining a shared repo and using issue tracking in github 
