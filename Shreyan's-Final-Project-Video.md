@@ -16,8 +16,6 @@ The project working demonstration:
  3. Client establishes socket communication which is indicated through blinking led and receives data from the server end.
  4. The server process the raw strings to obtain sensor value and displays it in the OLED screen
 
-Challenges faced and lessons learned
-
 ## Challenges
 1. Initially I could not able to interface the BME280 sensor since I had limited debugging options in the yocto build. Later I debugged the problem by hooking up a logic analyzer and by interfacing the sensor with Arduino. This helped me to incrementally update the application code and helped to interface the sensor
 
