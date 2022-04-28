@@ -1,5 +1,5 @@
 # Overview
-This page provide's an overview of Balapranesh's contribution to the AESD Final Project
+This page provide's an overview of Shreyan contribution to the AESD Final Project
 
 # Video Outline
 The link to the video can be found [here](https://drive.google.com/file/d/1Nhm-efEHs1zMWgOcotU6UAwi2dxBhFu_/view?usp=sharing)
@@ -24,7 +24,6 @@ The project working demonstration:
 3. While working on providing SPI support for the yocto build, I could not figure out how to test whether the changes were made in build.sh works as I didn't had an SPI sensor and the lead time was high in procuring one. So I connected MISO and MOSI pins and verified the functionality through test code without having a sesnor. 
 
 ## Lessons Learned
-The most important topics I learned from this project were:
 
 1. Modifying the build image to support yocto build for real hardware
 
